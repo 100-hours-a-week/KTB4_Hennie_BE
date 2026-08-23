@@ -11,6 +11,9 @@
 ## 아키텍처
 <img width="842" height="716" alt="image" src="https://github.com/user-attachments/assets/81e11b1c-44f7-410e-9ff3-5db66918cfce" />
 
+## ERD 설계
+<img width="2500" height="819" alt="image" src="https://github.com/user-attachments/assets/cb1231f2-24e1-49ef-9cb3-c70da4f88d42" />
+
 ## 구현 기능
 
 ### 회원과 인증

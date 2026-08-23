@@ -8,6 +8,12 @@
 
 기업 기술 블로그의 원문과 개발자들의 의견을 한곳에서 탐색하는 커뮤니티 서비스 **개발바닥**의 백엔드 레파지토리입니다.
 
+## 아키텍처
+<img width="842" height="716" alt="image" src="https://github.com/user-attachments/assets/81e11b1c-44f7-410e-9ff3-5db66918cfce" />
+
+## ERD 설계
+<img width="2500" height="819" alt="image" src="https://github.com/user-attachments/assets/cb1231f2-24e1-49ef-9cb3-c70da4f88d42" />
+
 ## 구현 기능
 
 ### 회원과 인증
